@@ -1,0 +1,8 @@
+node_modules/
+.wa-auth/
+.secrets/
+secrets/
+*.log
+__pycache__/
+*.bak*
+*.jsonl

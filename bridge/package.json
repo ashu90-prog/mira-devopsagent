@@ -1,0 +1,11 @@
+{
+  "name": "mira-wa-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WhatsApp companion bridge for Mira (Baileys multi-device). Links a spare WhatsApp account as a companion device and relays owner messages in one group to/from Mira.",
+  "main": "wa-bridge.js",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.1.1",
+    "pino": "^10.4.0"
+  }
+}
